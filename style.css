@@ -1,0 +1,40 @@
+body{
+    background-color:black;
+    color:antiquewhite;
+    font-family:Arial;
+    margin:30px;
+}
+h1{
+    text-align:center;
+    color:red;
+}
+h2{
+    color:aqua;
+}
+.project{
+    width:100px;
+    border:2px white;
+    margin-bottom: 20px;
+    background-color:burlywood;
+    color:blueviolet;
+}
+table{
+    width:100%;
+    border-collapse:collapse
+    margin-top:10px;
+}
+th,td{
+    border:1px white;
+    padding:10px;
+    text-align:left;
+}
+.image{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    display:block;
+    margin:0 auto 25px auto;
+}
+.center{
+    text-align:center;
+}
